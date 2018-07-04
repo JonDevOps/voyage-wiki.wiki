@@ -36,9 +36,10 @@
 TBD
 </details>
 
-<hr><details>
+<hr>
+<details>
 <summary>Tools & Resources</summary>
-<a href="https://github.com/Chingu-cohorts/voyage-wiki/wiki/Resources-FAQ">Useful Links</details</a>
+<a href="https://github.com/Chingu-cohorts/voyage-wiki/wiki/Resources-Links">Useful Links</a>
 <br> <a href="https://github.com/Chingu-cohorts/voyage-wiki/wiki/Resources-FAQ">FAQ</a>
 <br> <a href="https://github.com/Chingu-cohorts/voyage-wiki/wiki/Resources-Glossary">Glossary</a>
 </details>
