@@ -15,8 +15,8 @@
 <tr>
 <td align="left">-1 &amp; 0</td>
 <td align="left">PM</td>
-<td align="left">Slack invitation email</td>
-<td align="left">Read, click on link, and follow instructions to activate Slack account</td>
+<td align="left">Discord invitation email</td>
+<td align="left">Read, click on link, and follow instructions to activate Discord account</td>
 </tr>
 <tr>
 <td align="left"></td>
@@ -33,14 +33,14 @@
 <tr>
 <td align="left"></td>
 <td align="left">PM</td>
-<td align="left">Guidance in #chingu-news &amp; PMRoK Wiki</td>
+<td align="left">Guidance in #w3develops-news &amp; PMRoK Wiki</td>
 <td align="left">Review provided info, ask questions, and discuss with your peers</td>
 </tr>
 <tr>
 <td align="left">1</td>
 <td align="left">Team</td>
-<td align="left">Slack invitation email</td>
-<td align="left">Read, click on link, and follow instructions to activate Slack account</td>
+<td align="left">Discord invitation email</td>
+<td align="left">Read, click on link, and follow instructions to activate Discord account</td>
 </tr>
 <tr>
 <td align="left"></td>
